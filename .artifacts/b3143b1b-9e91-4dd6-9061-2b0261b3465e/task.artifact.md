@@ -1,0 +1,31 @@
+- [ ] Setup Dependencies and Core Infrastructure
+    - [ ] Update project-level `build.gradle.kts`
+    - [ ] Update app-level `build.gradle.kts`
+    - [ ] Create `AudioNodeApplication.kt`
+- [ ] Implement Core and Protocol layers
+    - [ ] `AudioConfig.kt`
+    - [ ] `ConnectionState.kt`
+    - [ ] `AppLogger.kt`
+    - [ ] `PacketType.kt`
+    - [ ] `PacketBuilder.kt`
+- [ ] Implement Settings layer
+    - [ ] `SettingsRepository.kt`
+    - [ ] `AppSettings.kt`
+    - [ ] `DataStoreSettingsRepository.kt`
+- [ ] Implement Audio and Network layers
+    - [ ] `AudioRecorder.kt`
+    - [ ] `AudioSender.kt`
+    - [ ] `UdpAudioSender.kt`
+- [ ] Implement Stream layer
+    - [ ] `StreamingManager.kt`
+    - [ ] `DefaultStreamingManager.kt`
+- [ ] Implement DI layer
+    - [ ] `AppModule.kt`
+- [ ] Implement UI layer
+    - [ ] Navigation setup
+    - [ ] Home Screen and ViewModel
+    - [ ] Settings Screen and ViewModel
+    - [ ] Update `MainActivity.kt`
+- [ ] Final touches
+    - [ ] `AndroidManifest.xml` (Permissions)
+    - [ ] Verification and Cleanup
